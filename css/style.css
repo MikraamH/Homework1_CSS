@@ -1,0 +1,38 @@
+body {
+    background-color: #c9c9c9;
+    font: verdana, sans-serif;
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;     
+  padding: 0;
+  margin: 0;
+  font: verdana, sans-serif;
+}
+
+
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    font-size: 300%;
+    color: #001454;
+    text-decoration: underline;
+}
+
+p {
+   font-size: 110%;
+   font-family: 'Times New Roman', serif;
+   color: #444444;
+   text-align: center;
+}
+
+a {
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+
+
+
